@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Формулы ЕГЭ по физике</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header>
+        <h1>Формулы ЕГЭ по физике</h1>
+        <p>Справочник и тренажёр для подготовки к экзамену</p>
+    </header>
+
+    <!-- Меню разделов -->
+    <nav>
+        <button onclick="showSection('mechanics')">Механика</button>
+        <button onclick="showSection('mkt')">МКТ и термодинамика</button>
+        <button onclick="showSection('electro')">Электродинамика</button>
+        <button onclick="showSection('optics')">Оптика</button>
+        <button onclick="showSection('quantum')">Квантовая физика</button>
+    </nav>
+
+    <!-- Область справочника -->
+    <main>
+        <section id="reference">
+            <h2>Справочник формул</h2>
+            <div id="formula-list">
+                <!-- Сюда app.js будет выводить формулы -->
+            </div>
+        </section>
+
+        <!-- Область тренажёра -->
+        <section id="trainer">
+            <h2>Тренажёр</h2>
+            <div id="trainer-box">
+                <!-- Сюда app.js будет выводить карточки -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Подключение скриптов -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

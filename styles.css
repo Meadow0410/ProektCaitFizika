@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1a1a2e;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+header {
+    background: #1e3a8a;
+    color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+nav button {
+    background: white;
+    border: 2px solid #1e3a8a;
+    color: #1e3a8a;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+nav button:hover {
+    background: #1e3a8a;
+    color: white;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+#formula-list, #trainer-box {
+    min-height: 100px;
+}.formula-card {
+    border-left: 4px solid #1e3a8a;
+    background: #f8faff;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.formula-card h3 {
+    color: #1e3a8a;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.formula-card .formula {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #0f172a;
+    margin: 10px 0;
+    font-family: 'Cambria Math', 'Times New Roman', serif;
+}
+
+.formula-card p {
+    font-size: 0.95rem;
+    margin: 5px 0;
+    color: #334155;
+}/* Тренажёр */
+.trainer-question {
+    text-align: center;
+}
+
+.trainer-label {
+    font-size: 1rem;
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+.trainer-formula {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin: 20px 0;
+    font-family: 'Cambria Math', 'Times New Roman', serif;
+}
+
+.trainer-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.trainer-option {
+    padding: 14px 16px;
+    border: 2px solid #cbd5e1;
+    background: white;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: left;
+}
+
+.trainer-option:hover:not(:disabled) {
+    border-color: #1e3a8a;
+    background: #f0f4ff;
+}
+
+.trainer-option.correct {
+    border-color: #16a34a;
+    background: #dcfce7;
+    color: #166534;
+}
+
+.trainer-option.wrong {
+    border-color: #dc2626;
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.trainer-option:disabled {
+    cursor: default;
+}
+
+.trainer-feedback {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 15px 0;
+    min-height: 1.5em;
+}
+
+.correct-feedback {
+    color: #16a34a;
+}
+
+.wrong-feedback {
+    color: #dc2626;
+}
+
+.trainer-stats {
+    font-size: 0.95rem;
+    color: #475569;
+    margin: 10px 0;
+}
+
+.trainer-next {
+    background: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.trainer-next:hover {
+    background: #152c6b;
+}
+
+@media (max-width: 600px) {
+    .trainer-options {
+        grid-template-columns: 1fr;
+    }
+    .trainer-formula {
+        font-size: 1.5rem;
+    }
+}
